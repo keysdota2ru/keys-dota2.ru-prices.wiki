@@ -8,7 +8,6 @@ chrome://extensions/
 - Перезапустить все задачи хрома
 - Нажать на иконку на панели расширений хром -> Включить -> Выбрать валюту -> Сохранить -> Обновить страницу
 
-
 ![](http://keys-dota2.ru/app1.png)![](http://keys-dota2.ru/app4.png)
 ![](http://keys-dota2.ru/app2.png)
 ![](http://keys-dota2.ru/app3.png)

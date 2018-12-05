@@ -1,4 +1,5 @@
-Расширения к Chrome для подсчёта цены предметов и ключей в обменах Steam с сайта [keys-dota2.ru](http://keys-dota2.ru/)
+Расширения к Chrome для подсчёта цены предметов и ключей в обменах Steam с сайта:
+[keys-dota2.ru](http://keys-dota2.ru/)
 
 Установка:
 chrome://extensions/
